@@ -2,6 +2,6 @@
 models/elasticast/*.pth
 __pycache__/
 *.pyc
-ElasticAST/
-predictions/
+/ElasticAST/
+/predictions/
 *.wav
