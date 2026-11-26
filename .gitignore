@@ -1,0 +1,7 @@
+# ElasticAST weights are distributed as a release asset (file too large for git)
+models/elasticast/*.pth
+__pycache__/
+*.pyc
+ElasticAST/
+predictions/
+*.wav

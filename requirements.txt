@@ -1,0 +1,13 @@
+# Versions used for the results in the paper (Python 3.10).
+# Install PyTorch for your CUDA version first, see https://pytorch.org
+torch==2.5.1
+torchaudio==2.5.1
+ultralytics==8.4.51
+timm==0.9.12
+einops==0.8.2
+librosa==0.11.0
+numpy==1.26.4
+opencv-python==4.6.0.66
+pandas==1.5.3
+scipy==1.15.3
+soundfile==0.13.1
